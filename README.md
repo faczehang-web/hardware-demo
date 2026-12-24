@@ -4,7 +4,9 @@
 
 ## 在线体验
 
-打开 `index.html`，或在仓库中点击 `index.html` → **Raw** 直接运行。
+开启 GitHub Pages 后访问：<https://faczehang-web.github.io/hardware-demo/>
+
+> 未开启 Pages 时，可将 `index.html` 下载到本地，用浏览器直接打开运行。
 
 ## 功能
 
