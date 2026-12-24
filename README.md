@@ -4,9 +4,10 @@
 
 ## 在线体验
 
-开启 GitHub Pages 后访问：<https://faczehang-web.github.io/hardware-demo/>
+- 游戏页面：<https://faczehang-web.github.io/hardware-demo/>
+- 文件直链：<https://faczehang-web.github.io/hardware-demo/index.html>
 
-> 未开启 Pages 时，可将 `index.html` 下载到本地，用浏览器直接打开运行。
+> 也可将 `index.html` 下载到本地，用浏览器直接打开运行。
 
 ## 功能
 
